@@ -50,7 +50,7 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "ffffffff_ffffffff_fffffff5_ffffffaf",
+    "visible_layers": "ffffffff_ffffffff_fffffff5_fffffeef",
     "zone_display_mode": 0
   },
   "git": {
@@ -64,6 +64,8 @@
   },
   "net_inspector_panel": {
     "col_hidden": [
+      false,
+      false,
       false,
       false,
       false,
@@ -89,7 +91,9 @@
       8,
       9,
       10,
-      11
+      11,
+      12,
+      13
     ],
     "col_widths": [
       162,
@@ -100,6 +104,8 @@
       91,
       91,
       71,
+      91,
+      91,
       91,
       91,
       91,
