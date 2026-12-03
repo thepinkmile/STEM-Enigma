@@ -1,0 +1,2455 @@
+// Copyright (C) 2025  Altera Corporation. All rights reserved.
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and any partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, the Altera Quartus Prime License Agreement,
+// the Altera IP License Agreement, or other applicable license
+// agreement, including, without limitation, that your use is for
+// the sole purpose of programming logic devices manufactured by
+// Altera and sold by Altera or its authorized distributors.  Please
+// refer to the Altera Software License Subscription Agreements 
+// on the Quartus Prime software download page.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus Prime"
+// VERSION "Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition"
+
+// DATE "03/12/2026 07:53:04"
+
+// 
+// Device: Altera EPM240T100C5 Package TQFP100
+// 
+
+// 
+// This Verilog file should be used for Questa Altera FPGA (Verilog) only
+// 
+
+`timescale 1 ps/ 1 ps
+
+module mux_rom_demux (
+	OUT_OVERFLOW_1,
+	IN_1,
+	IN_2,
+	IN_3,
+	IN_4,
+	IN_5,
+	IN_6,
+	IN_7,
+	IN_8,
+	IN_9,
+	IN_10,
+	IN_11,
+	IN_12,
+	IN_13,
+	IN_14,
+	IN_15,
+	IN_16,
+	IN_17,
+	IN_18,
+	IN_19,
+	IN_20,
+	IN_21,
+	IN_22,
+	IN_23,
+	IN_24,
+	IN_25,
+	IN_26,
+	IN_27,
+	IN_28,
+	IN_29,
+	IN_30,
+	IN_31,
+	IN_32,
+	IN_33,
+	IN_34,
+	IN_35,
+	IN_36,
+	OUT_1,
+	OUT_2,
+	OUT_3,
+	OUT_4,
+	OUT_5,
+	OUT_6,
+	OUT_7,
+	OUT_8,
+	OUT_9,
+	OUT_10,
+	OUT_11,
+	OUT_12);
+output 	OUT_OVERFLOW_1;
+input 	IN_1;
+input 	IN_2;
+input 	IN_3;
+input 	IN_4;
+input 	IN_5;
+input 	IN_6;
+input 	IN_7;
+input 	IN_8;
+input 	IN_9;
+input 	IN_10;
+input 	IN_11;
+input 	IN_12;
+input 	IN_13;
+input 	IN_14;
+input 	IN_15;
+input 	IN_16;
+input 	IN_17;
+input 	IN_18;
+input 	IN_19;
+input 	IN_20;
+input 	IN_21;
+input 	IN_22;
+input 	IN_23;
+input 	IN_24;
+input 	IN_25;
+input 	IN_26;
+input 	IN_27;
+input 	IN_28;
+input 	IN_29;
+input 	IN_30;
+input 	IN_31;
+input 	IN_32;
+input 	IN_33;
+input 	IN_34;
+input 	IN_35;
+input 	IN_36;
+output 	OUT_1;
+output 	OUT_2;
+output 	OUT_3;
+output 	OUT_4;
+output 	OUT_5;
+output 	OUT_6;
+output 	OUT_7;
+output 	OUT_8;
+output 	OUT_9;
+output 	OUT_10;
+output 	OUT_11;
+output 	OUT_12;
+
+// Design Ports Information
+
+
+wire gnd;
+wire vcc;
+wire unknown;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+assign unknown = 1'bx;
+
+tri1 devclrn;
+tri1 devpor;
+tri1 devoe;
+wire \inst4|auto_generated|maxii_ufm_block1~drdout ;
+wire \key_debounce|debounce_dff_3~regout ;
+wire \IN_21~combout ;
+wire \IN_20~combout ;
+wire \IN_23~combout ;
+wire \IN_22~combout ;
+wire \enc01|bit3_or_3~1_combout ;
+wire \IN_19~combout ;
+wire \IN_18~combout ;
+wire \IN_16~combout ;
+wire \IN_17~combout ;
+wire \enc01|bit5_or_3~0_combout ;
+wire \enc01|bit5_or_3~1_combout ;
+wire \IN_5~combout ;
+wire \IN_1~combout ;
+wire \IN_33~combout ;
+wire \enc01|bit1_or_3~0_combout ;
+wire \IN_28~combout ;
+wire \IN_31~combout ;
+wire \IN_29~combout ;
+wire \IN_30~combout ;
+wire \enc01|bit3_or_3~2_combout ;
+wire \IN_15~combout ;
+wire \IN_12~combout ;
+wire \IN_14~combout ;
+wire \IN_13~combout ;
+wire \enc01|bit3_or_3~3_combout ;
+wire \IN_6~combout ;
+wire \IN_7~combout ;
+wire \IN_4~combout ;
+wire \enc01|bit3_or_3~4_combout ;
+wire \enc01|bit3_or_3~5_combout ;
+wire \IN_36~combout ;
+wire \enc01|bit3_or_3~combout ;
+wire \IN_35~combout ;
+wire \IN_3~combout ;
+wire \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~0_combout ;
+wire \IN_2~combout ;
+wire \IN_34~combout ;
+wire \enc01|bit2_or_3~0_combout ;
+wire \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~1_combout ;
+wire \IN_9~combout ;
+wire \IN_11~combout ;
+wire \IN_8~combout ;
+wire \IN_10~combout ;
+wire \enc01|bit4_or_3~1_combout ;
+wire \IN_24~combout ;
+wire \IN_27~combout ;
+wire \IN_26~combout ;
+wire \IN_25~combout ;
+wire \enc01|bit4_or_3~0_combout ;
+wire \enc01|bit4_or_3~2_combout ;
+wire \IN_32~combout ;
+wire \enc01|bit6_or_2~0_combout ;
+wire \enc01|bit6_or_2~combout ;
+wire \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2_combout ;
+wire \enc01|bit1_or_3~1_combout ;
+wire \enc01|bit1_or_3~2_combout ;
+wire \enc01|bit1_or_3~3_combout ;
+wire \enc01|bit1_or_3~4_combout ;
+wire \enc01|bit1_or_3~combout ;
+wire \enc01|bit2_or_3~2_combout ;
+wire \enc01|bit2_or_3~1_combout ;
+wire \enc01|bit2_or_3~combout ;
+wire \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[2]~6_combout ;
+wire \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cout[2]~COUT1_1 ;
+wire \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~2 ;
+wire \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[3]~4_combout ;
+wire \enc01|bit5_or_3~2_combout ;
+wire \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[4]~7_combout ;
+wire \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[3]~0_combout ;
+wire \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[5]~5_combout ;
+wire \~GND~combout ;
+wire \inst4|auto_generated|osc ;
+wire \enc01|mem_shift_or~0_combout ;
+wire \enc01|mem_shift_or~1_combout ;
+wire \enc01|mem_shift_or~2_combout ;
+wire \key_debounce|debounce_dff_1~regout ;
+wire \key_debounce|debounce_dff_2~regout ;
+wire \key_debounce|debounce_and ;
+wire \key_counter|map_tff_1~regout ;
+wire \key_counter|map_tff_2~regout ;
+wire \key_counter|map_tff_3~regout ;
+wire \key_counter|map_tff_4~regout ;
+wire \key_counter|map_tff_5~regout ;
+wire \key_counter|map_tff_6~regout ;
+wire [5:0] \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cout ;
+wire [5:0] \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer ;
+
+
+// Location: PIN_34,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_21~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_21~combout ),
+	.padio(IN_21));
+// synopsys translate_off
+defparam \IN_21~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_33,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_20~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_20~combout ),
+	.padio(IN_20));
+// synopsys translate_off
+defparam \IN_20~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_36,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_23~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_23~combout ),
+	.padio(IN_23));
+// synopsys translate_off
+defparam \IN_23~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_35,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_22~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_22~combout ),
+	.padio(IN_22));
+// synopsys translate_off
+defparam \IN_22~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X7_Y2_N7
+maxii_lcell \enc01|bit3_or_3~1 (
+// Equation(s):
+// \enc01|bit3_or_3~1_combout  = (\IN_21~combout  & (\IN_20~combout  & (\IN_23~combout  & \IN_22~combout )))
+
+	.clk(gnd),
+	.dataa(\IN_21~combout ),
+	.datab(\IN_20~combout ),
+	.datac(\IN_23~combout ),
+	.datad(\IN_22~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit3_or_3~1_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit3_or_3~1 .lut_mask = "8000";
+defparam \enc01|bit3_or_3~1 .operation_mode = "normal";
+defparam \enc01|bit3_or_3~1 .output_mode = "comb_only";
+defparam \enc01|bit3_or_3~1 .register_cascade_mode = "off";
+defparam \enc01|bit3_or_3~1 .sum_lutc_input = "datac";
+defparam \enc01|bit3_or_3~1 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_30,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_19~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_19~combout ),
+	.padio(IN_19));
+// synopsys translate_off
+defparam \IN_19~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_29,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_18~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_18~combout ),
+	.padio(IN_18));
+// synopsys translate_off
+defparam \IN_18~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_27,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_16~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_16~combout ),
+	.padio(IN_16));
+// synopsys translate_off
+defparam \IN_16~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_28,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_17~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_17~combout ),
+	.padio(IN_17));
+// synopsys translate_off
+defparam \IN_17~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X7_Y2_N1
+maxii_lcell \enc01|bit5_or_3~0 (
+// Equation(s):
+// \enc01|bit5_or_3~0_combout  = (\IN_16~combout  & (((\IN_17~combout ))))
+
+	.clk(gnd),
+	.dataa(\IN_16~combout ),
+	.datab(vcc),
+	.datac(\IN_17~combout ),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit5_or_3~0_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit5_or_3~0 .lut_mask = "a0a0";
+defparam \enc01|bit5_or_3~0 .operation_mode = "normal";
+defparam \enc01|bit5_or_3~0 .output_mode = "comb_only";
+defparam \enc01|bit5_or_3~0 .register_cascade_mode = "off";
+defparam \enc01|bit5_or_3~0 .sum_lutc_input = "datac";
+defparam \enc01|bit5_or_3~0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X6_Y2_N4
+maxii_lcell \enc01|bit5_or_3~1 (
+// Equation(s):
+// \enc01|bit5_or_3~1_combout  = (\enc01|bit3_or_3~1_combout  & (\IN_19~combout  & (\IN_18~combout  & \enc01|bit5_or_3~0_combout )))
+
+	.clk(gnd),
+	.dataa(\enc01|bit3_or_3~1_combout ),
+	.datab(\IN_19~combout ),
+	.datac(\IN_18~combout ),
+	.datad(\enc01|bit5_or_3~0_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit5_or_3~1_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit5_or_3~1 .lut_mask = "8000";
+defparam \enc01|bit5_or_3~1 .operation_mode = "normal";
+defparam \enc01|bit5_or_3~1 .output_mode = "comb_only";
+defparam \enc01|bit5_or_3~1 .register_cascade_mode = "off";
+defparam \enc01|bit5_or_3~1 .sum_lutc_input = "datac";
+defparam \enc01|bit5_or_3~1 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_6,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_5~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_5~combout ),
+	.padio(IN_5));
+// synopsys translate_off
+defparam \IN_5~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_2,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_1~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_1~combout ),
+	.padio(IN_1));
+// synopsys translate_off
+defparam \IN_1~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_50,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_33~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_33~combout ),
+	.padio(IN_33));
+// synopsys translate_off
+defparam \IN_33~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X7_Y3_N6
+maxii_lcell \enc01|bit1_or_3~0 (
+// Equation(s):
+// \enc01|bit1_or_3~0_combout  = (\IN_5~combout  & (\IN_1~combout  & ((\IN_33~combout ))))
+
+	.clk(gnd),
+	.dataa(\IN_5~combout ),
+	.datab(\IN_1~combout ),
+	.datac(vcc),
+	.datad(\IN_33~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit1_or_3~0_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit1_or_3~0 .lut_mask = "8800";
+defparam \enc01|bit1_or_3~0 .operation_mode = "normal";
+defparam \enc01|bit1_or_3~0 .output_mode = "comb_only";
+defparam \enc01|bit1_or_3~0 .register_cascade_mode = "off";
+defparam \enc01|bit1_or_3~0 .sum_lutc_input = "datac";
+defparam \enc01|bit1_or_3~0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_41,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_28~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_28~combout ),
+	.padio(IN_28));
+// synopsys translate_off
+defparam \IN_28~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_48,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_31~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_31~combout ),
+	.padio(IN_31));
+// synopsys translate_off
+defparam \IN_31~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_42,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_29~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_29~combout ),
+	.padio(IN_29));
+// synopsys translate_off
+defparam \IN_29~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_47,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_30~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_30~combout ),
+	.padio(IN_30));
+// synopsys translate_off
+defparam \IN_30~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X7_Y2_N4
+maxii_lcell \enc01|bit3_or_3~2 (
+// Equation(s):
+// \enc01|bit3_or_3~2_combout  = (\IN_28~combout  & (\IN_31~combout  & (\IN_29~combout  & \IN_30~combout )))
+
+	.clk(gnd),
+	.dataa(\IN_28~combout ),
+	.datab(\IN_31~combout ),
+	.datac(\IN_29~combout ),
+	.datad(\IN_30~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit3_or_3~2_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit3_or_3~2 .lut_mask = "8000";
+defparam \enc01|bit3_or_3~2 .operation_mode = "normal";
+defparam \enc01|bit3_or_3~2 .output_mode = "comb_only";
+defparam \enc01|bit3_or_3~2 .register_cascade_mode = "off";
+defparam \enc01|bit3_or_3~2 .sum_lutc_input = "datac";
+defparam \enc01|bit3_or_3~2 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_26,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_15~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_15~combout ),
+	.padio(IN_15));
+// synopsys translate_off
+defparam \IN_15~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_19,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_12~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_12~combout ),
+	.padio(IN_12));
+// synopsys translate_off
+defparam \IN_12~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_21,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_14~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_14~combout ),
+	.padio(IN_14));
+// synopsys translate_off
+defparam \IN_14~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_20,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_13~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_13~combout ),
+	.padio(IN_13));
+// synopsys translate_off
+defparam \IN_13~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X7_Y2_N9
+maxii_lcell \enc01|bit3_or_3~3 (
+// Equation(s):
+// \enc01|bit3_or_3~3_combout  = (\IN_15~combout  & (\IN_12~combout  & (\IN_14~combout  & \IN_13~combout )))
+
+	.clk(gnd),
+	.dataa(\IN_15~combout ),
+	.datab(\IN_12~combout ),
+	.datac(\IN_14~combout ),
+	.datad(\IN_13~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit3_or_3~3_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit3_or_3~3 .lut_mask = "8000";
+defparam \enc01|bit3_or_3~3 .operation_mode = "normal";
+defparam \enc01|bit3_or_3~3 .output_mode = "comb_only";
+defparam \enc01|bit3_or_3~3 .register_cascade_mode = "off";
+defparam \enc01|bit3_or_3~3 .sum_lutc_input = "datac";
+defparam \enc01|bit3_or_3~3 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_7,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_6~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_6~combout ),
+	.padio(IN_6));
+// synopsys translate_off
+defparam \IN_6~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_8,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_7~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_7~combout ),
+	.padio(IN_7));
+// synopsys translate_off
+defparam \IN_7~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_5,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_4~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_4~combout ),
+	.padio(IN_4));
+// synopsys translate_off
+defparam \IN_4~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X7_Y3_N9
+maxii_lcell \enc01|bit3_or_3~4 (
+// Equation(s):
+// \enc01|bit3_or_3~4_combout  = (((!\IN_5~combout ) # (!\IN_4~combout )) # (!\IN_7~combout )) # (!\IN_6~combout )
+
+	.clk(gnd),
+	.dataa(\IN_6~combout ),
+	.datab(\IN_7~combout ),
+	.datac(\IN_4~combout ),
+	.datad(\IN_5~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit3_or_3~4_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit3_or_3~4 .lut_mask = "7fff";
+defparam \enc01|bit3_or_3~4 .operation_mode = "normal";
+defparam \enc01|bit3_or_3~4 .output_mode = "comb_only";
+defparam \enc01|bit3_or_3~4 .register_cascade_mode = "off";
+defparam \enc01|bit3_or_3~4 .sum_lutc_input = "datac";
+defparam \enc01|bit3_or_3~4 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X6_Y2_N2
+maxii_lcell \enc01|bit3_or_3~5 (
+// Equation(s):
+// \enc01|bit3_or_3~5_combout  = (((\enc01|bit3_or_3~4_combout ) # (!\enc01|bit3_or_3~3_combout )) # (!\enc01|bit3_or_3~2_combout )) # (!\enc01|bit3_or_3~1_combout )
+
+	.clk(gnd),
+	.dataa(\enc01|bit3_or_3~1_combout ),
+	.datab(\enc01|bit3_or_3~2_combout ),
+	.datac(\enc01|bit3_or_3~3_combout ),
+	.datad(\enc01|bit3_or_3~4_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit3_or_3~5_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit3_or_3~5 .lut_mask = "ff7f";
+defparam \enc01|bit3_or_3~5 .operation_mode = "normal";
+defparam \enc01|bit3_or_3~5 .output_mode = "comb_only";
+defparam \enc01|bit3_or_3~5 .register_cascade_mode = "off";
+defparam \enc01|bit3_or_3~5 .sum_lutc_input = "datac";
+defparam \enc01|bit3_or_3~5 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_53,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_36~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_36~combout ),
+	.padio(IN_36));
+// synopsys translate_off
+defparam \IN_36~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X7_Y3_N0
+maxii_lcell \enc01|bit3_or_3 (
+// Equation(s):
+// \enc01|bit3_or_3~combout  = (\enc01|bit3_or_3~5_combout ) # (((!\IN_36~combout )))
+
+	.clk(gnd),
+	.dataa(\enc01|bit3_or_3~5_combout ),
+	.datab(vcc),
+	.datac(\IN_36~combout ),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit3_or_3~combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit3_or_3 .lut_mask = "afaf";
+defparam \enc01|bit3_or_3 .operation_mode = "normal";
+defparam \enc01|bit3_or_3 .output_mode = "comb_only";
+defparam \enc01|bit3_or_3 .register_cascade_mode = "off";
+defparam \enc01|bit3_or_3 .sum_lutc_input = "datac";
+defparam \enc01|bit3_or_3 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_52,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_35~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_35~combout ),
+	.padio(IN_35));
+// synopsys translate_off
+defparam \IN_35~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_4,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_3~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_3~combout ),
+	.padio(IN_3));
+// synopsys translate_off
+defparam \IN_3~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X7_Y3_N7
+maxii_lcell \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~0 (
+// Equation(s):
+// \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~0_combout  = ((\IN_7~combout  & (\IN_35~combout  & \IN_3~combout )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\IN_7~combout ),
+	.datac(\IN_35~combout ),
+	.datad(\IN_3~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~0_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~0 .lut_mask = "c000";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~0 .operation_mode = "normal";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~0 .output_mode = "comb_only";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~0 .register_cascade_mode = "off";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~0 .sum_lutc_input = "datac";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_3,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_2~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_2~combout ),
+	.padio(IN_2));
+// synopsys translate_off
+defparam \IN_2~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_51,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_34~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_34~combout ),
+	.padio(IN_34));
+// synopsys translate_off
+defparam \IN_34~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X7_Y3_N2
+maxii_lcell \enc01|bit2_or_3~0 (
+// Equation(s):
+// \enc01|bit2_or_3~0_combout  = (\IN_2~combout  & (((\IN_6~combout  & \IN_34~combout ))))
+
+	.clk(gnd),
+	.dataa(\IN_2~combout ),
+	.datab(vcc),
+	.datac(\IN_6~combout ),
+	.datad(\IN_34~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit2_or_3~0_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit2_or_3~0 .lut_mask = "a000";
+defparam \enc01|bit2_or_3~0 .operation_mode = "normal";
+defparam \enc01|bit2_or_3~0 .output_mode = "comb_only";
+defparam \enc01|bit2_or_3~0 .register_cascade_mode = "off";
+defparam \enc01|bit2_or_3~0 .sum_lutc_input = "datac";
+defparam \enc01|bit2_or_3~0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y3_N3
+maxii_lcell \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~1 (
+// Equation(s):
+// \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~1_combout  = (\enc01|bit3_or_3~combout  & (((!\enc01|bit2_or_3~0_combout ) # (!\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~0_combout )) # (!\enc01|bit1_or_3~0_combout 
+// )))
+
+	.clk(gnd),
+	.dataa(\enc01|bit1_or_3~0_combout ),
+	.datab(\enc01|bit3_or_3~combout ),
+	.datac(\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~0_combout ),
+	.datad(\enc01|bit2_or_3~0_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~1_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~1 .lut_mask = "4ccc";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~1 .operation_mode = "normal";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~1 .output_mode = "comb_only";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~1 .register_cascade_mode = "off";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~1 .sum_lutc_input = "datac";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~1 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_16,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_9~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_9~combout ),
+	.padio(IN_9));
+// synopsys translate_off
+defparam \IN_9~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_18,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_11~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_11~combout ),
+	.padio(IN_11));
+// synopsys translate_off
+defparam \IN_11~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_15,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_8~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_8~combout ),
+	.padio(IN_8));
+// synopsys translate_off
+defparam \IN_8~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_17,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_10~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_10~combout ),
+	.padio(IN_10));
+// synopsys translate_off
+defparam \IN_10~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X2_Y2_N2
+maxii_lcell \enc01|bit4_or_3~1 (
+// Equation(s):
+// \enc01|bit4_or_3~1_combout  = (\IN_9~combout  & (\IN_11~combout  & (\IN_8~combout  & \IN_10~combout )))
+
+	.clk(gnd),
+	.dataa(\IN_9~combout ),
+	.datab(\IN_11~combout ),
+	.datac(\IN_8~combout ),
+	.datad(\IN_10~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit4_or_3~1_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit4_or_3~1 .lut_mask = "8000";
+defparam \enc01|bit4_or_3~1 .operation_mode = "normal";
+defparam \enc01|bit4_or_3~1 .output_mode = "comb_only";
+defparam \enc01|bit4_or_3~1 .register_cascade_mode = "off";
+defparam \enc01|bit4_or_3~1 .sum_lutc_input = "datac";
+defparam \enc01|bit4_or_3~1 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_37,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_24~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_24~combout ),
+	.padio(IN_24));
+// synopsys translate_off
+defparam \IN_24~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_40,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_27~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_27~combout ),
+	.padio(IN_27));
+// synopsys translate_off
+defparam \IN_27~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_39,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_26~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_26~combout ),
+	.padio(IN_26));
+// synopsys translate_off
+defparam \IN_26~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_38,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_25~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_25~combout ),
+	.padio(IN_25));
+// synopsys translate_off
+defparam \IN_25~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X5_Y1_N2
+maxii_lcell \enc01|bit4_or_3~0 (
+// Equation(s):
+// \enc01|bit4_or_3~0_combout  = (\IN_24~combout  & (\IN_27~combout  & (\IN_26~combout  & \IN_25~combout )))
+
+	.clk(gnd),
+	.dataa(\IN_24~combout ),
+	.datab(\IN_27~combout ),
+	.datac(\IN_26~combout ),
+	.datad(\IN_25~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit4_or_3~0_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit4_or_3~0 .lut_mask = "8000";
+defparam \enc01|bit4_or_3~0 .operation_mode = "normal";
+defparam \enc01|bit4_or_3~0 .output_mode = "comb_only";
+defparam \enc01|bit4_or_3~0 .register_cascade_mode = "off";
+defparam \enc01|bit4_or_3~0 .sum_lutc_input = "datac";
+defparam \enc01|bit4_or_3~0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y3_N4
+maxii_lcell \enc01|bit4_or_3~2 (
+// Equation(s):
+// \enc01|bit4_or_3~2_combout  = (\enc01|bit4_or_3~1_combout  & (\enc01|bit4_or_3~0_combout  & (\enc01|bit3_or_3~3_combout  & \enc01|bit3_or_3~2_combout )))
+
+	.clk(gnd),
+	.dataa(\enc01|bit4_or_3~1_combout ),
+	.datab(\enc01|bit4_or_3~0_combout ),
+	.datac(\enc01|bit3_or_3~3_combout ),
+	.datad(\enc01|bit3_or_3~2_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit4_or_3~2_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit4_or_3~2 .lut_mask = "8000";
+defparam \enc01|bit4_or_3~2 .operation_mode = "normal";
+defparam \enc01|bit4_or_3~2 .output_mode = "comb_only";
+defparam \enc01|bit4_or_3~2 .register_cascade_mode = "off";
+defparam \enc01|bit4_or_3~2 .sum_lutc_input = "datac";
+defparam \enc01|bit4_or_3~2 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_49,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \IN_32~I (
+	.datain(gnd),
+	.oe(gnd),
+	.combout(\IN_32~combout ),
+	.padio(IN_32));
+// synopsys translate_off
+defparam \IN_32~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X7_Y3_N4
+maxii_lcell \enc01|bit6_or_2~0 (
+// Equation(s):
+// \enc01|bit6_or_2~0_combout  = (((\IN_36~combout  & \IN_32~combout )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(\IN_36~combout ),
+	.datad(\IN_32~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit6_or_2~0_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit6_or_2~0 .lut_mask = "f000";
+defparam \enc01|bit6_or_2~0 .operation_mode = "normal";
+defparam \enc01|bit6_or_2~0 .output_mode = "comb_only";
+defparam \enc01|bit6_or_2~0 .register_cascade_mode = "off";
+defparam \enc01|bit6_or_2~0 .sum_lutc_input = "datac";
+defparam \enc01|bit6_or_2~0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y3_N5
+maxii_lcell \enc01|bit6_or_2 (
+// Equation(s):
+// \enc01|bit6_or_2~combout  = (((!\IN_33~combout ) # (!\IN_35~combout )) # (!\IN_34~combout )) # (!\enc01|bit6_or_2~0_combout )
+
+	.clk(gnd),
+	.dataa(\enc01|bit6_or_2~0_combout ),
+	.datab(\IN_34~combout ),
+	.datac(\IN_35~combout ),
+	.datad(\IN_33~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit6_or_2~combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit6_or_2 .lut_mask = "7fff";
+defparam \enc01|bit6_or_2 .operation_mode = "normal";
+defparam \enc01|bit6_or_2 .output_mode = "comb_only";
+defparam \enc01|bit6_or_2 .register_cascade_mode = "off";
+defparam \enc01|bit6_or_2 .sum_lutc_input = "datac";
+defparam \enc01|bit6_or_2 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y3_N6
+maxii_lcell \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2 (
+// Equation(s):
+// \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2_combout  = (\enc01|bit6_or_2~combout  & (((\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~1_combout ) # (!\enc01|bit4_or_3~2_combout )) # (!\enc01|bit5_or_3~1_combout 
+// )))
+
+	.clk(gnd),
+	.dataa(\enc01|bit5_or_3~1_combout ),
+	.datab(\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~1_combout ),
+	.datac(\enc01|bit4_or_3~2_combout ),
+	.datad(\enc01|bit6_or_2~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2 .lut_mask = "df00";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2 .operation_mode = "normal";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2 .output_mode = "comb_only";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2 .register_cascade_mode = "off";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2 .sum_lutc_input = "datac";
+defparam \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y2_N3
+maxii_lcell \enc01|bit1_or_3~1 (
+// Equation(s):
+// \enc01|bit1_or_3~1_combout  = (((!\IN_13~combout )) # (!\IN_17~combout ))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\IN_17~combout ),
+	.datac(\IN_13~combout ),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit1_or_3~1_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit1_or_3~1 .lut_mask = "3f3f";
+defparam \enc01|bit1_or_3~1 .operation_mode = "normal";
+defparam \enc01|bit1_or_3~1 .output_mode = "comb_only";
+defparam \enc01|bit1_or_3~1 .register_cascade_mode = "off";
+defparam \enc01|bit1_or_3~1 .sum_lutc_input = "datac";
+defparam \enc01|bit1_or_3~1 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y2_N5
+maxii_lcell \enc01|bit1_or_3~2 (
+// Equation(s):
+// \enc01|bit1_or_3~2_combout  = (((\enc01|bit1_or_3~1_combout ) # (!\IN_29~combout )) # (!\IN_25~combout )) # (!\IN_21~combout )
+
+	.clk(gnd),
+	.dataa(\IN_21~combout ),
+	.datab(\IN_25~combout ),
+	.datac(\IN_29~combout ),
+	.datad(\enc01|bit1_or_3~1_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit1_or_3~2_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit1_or_3~2 .lut_mask = "ff7f";
+defparam \enc01|bit1_or_3~2 .operation_mode = "normal";
+defparam \enc01|bit1_or_3~2 .output_mode = "comb_only";
+defparam \enc01|bit1_or_3~2 .register_cascade_mode = "off";
+defparam \enc01|bit1_or_3~2 .sum_lutc_input = "datac";
+defparam \enc01|bit1_or_3~2 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y2_N8
+maxii_lcell \enc01|bit1_or_3~3 (
+// Equation(s):
+// \enc01|bit1_or_3~3_combout  = (\IN_23~combout  & (\IN_19~combout  & (\IN_15~combout  & \IN_27~combout )))
+
+	.clk(gnd),
+	.dataa(\IN_23~combout ),
+	.datab(\IN_19~combout ),
+	.datac(\IN_15~combout ),
+	.datad(\IN_27~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit1_or_3~3_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit1_or_3~3 .lut_mask = "8000";
+defparam \enc01|bit1_or_3~3 .operation_mode = "normal";
+defparam \enc01|bit1_or_3~3 .output_mode = "comb_only";
+defparam \enc01|bit1_or_3~3 .register_cascade_mode = "off";
+defparam \enc01|bit1_or_3~3 .sum_lutc_input = "datac";
+defparam \enc01|bit1_or_3~3 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y4_N4
+maxii_lcell \enc01|bit1_or_3~4 (
+// Equation(s):
+// \enc01|bit1_or_3~4_combout  = (\enc01|bit1_or_3~3_combout  & (\IN_31~combout  & (\IN_11~combout  & \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~0_combout )))
+
+	.clk(gnd),
+	.dataa(\enc01|bit1_or_3~3_combout ),
+	.datab(\IN_31~combout ),
+	.datac(\IN_11~combout ),
+	.datad(\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~0_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit1_or_3~4_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit1_or_3~4 .lut_mask = "8000";
+defparam \enc01|bit1_or_3~4 .operation_mode = "normal";
+defparam \enc01|bit1_or_3~4 .output_mode = "comb_only";
+defparam \enc01|bit1_or_3~4 .register_cascade_mode = "off";
+defparam \enc01|bit1_or_3~4 .sum_lutc_input = "datac";
+defparam \enc01|bit1_or_3~4 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y4_N9
+maxii_lcell \enc01|bit1_or_3 (
+// Equation(s):
+// \enc01|bit1_or_3~combout  = (\enc01|bit1_or_3~2_combout ) # (((!\enc01|bit1_or_3~4_combout ) # (!\enc01|bit1_or_3~0_combout )) # (!\IN_9~combout ))
+
+	.clk(gnd),
+	.dataa(\enc01|bit1_or_3~2_combout ),
+	.datab(\IN_9~combout ),
+	.datac(\enc01|bit1_or_3~0_combout ),
+	.datad(\enc01|bit1_or_3~4_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit1_or_3~combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit1_or_3 .lut_mask = "bfff";
+defparam \enc01|bit1_or_3 .operation_mode = "normal";
+defparam \enc01|bit1_or_3 .output_mode = "comb_only";
+defparam \enc01|bit1_or_3 .register_cascade_mode = "off";
+defparam \enc01|bit1_or_3 .sum_lutc_input = "datac";
+defparam \enc01|bit1_or_3 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y2_N0
+maxii_lcell \enc01|bit2_or_3~2 (
+// Equation(s):
+// \enc01|bit2_or_3~2_combout  = (((!\IN_26~combout ) # (!\IN_18~combout )) # (!\IN_14~combout )) # (!\IN_22~combout )
+
+	.clk(gnd),
+	.dataa(\IN_22~combout ),
+	.datab(\IN_14~combout ),
+	.datac(\IN_18~combout ),
+	.datad(\IN_26~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit2_or_3~2_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit2_or_3~2 .lut_mask = "7fff";
+defparam \enc01|bit2_or_3~2 .operation_mode = "normal";
+defparam \enc01|bit2_or_3~2 .output_mode = "comb_only";
+defparam \enc01|bit2_or_3~2 .register_cascade_mode = "off";
+defparam \enc01|bit2_or_3~2 .sum_lutc_input = "datac";
+defparam \enc01|bit2_or_3~2 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y3_N1
+maxii_lcell \enc01|bit2_or_3~1 (
+// Equation(s):
+// \enc01|bit2_or_3~1_combout  = (((!\IN_34~combout ) # (!\IN_6~combout )) # (!\IN_10~combout )) # (!\IN_2~combout )
+
+	.clk(gnd),
+	.dataa(\IN_2~combout ),
+	.datab(\IN_10~combout ),
+	.datac(\IN_6~combout ),
+	.datad(\IN_34~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit2_or_3~1_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit2_or_3~1 .lut_mask = "7fff";
+defparam \enc01|bit2_or_3~1 .operation_mode = "normal";
+defparam \enc01|bit2_or_3~1 .output_mode = "comb_only";
+defparam \enc01|bit2_or_3~1 .register_cascade_mode = "off";
+defparam \enc01|bit2_or_3~1 .sum_lutc_input = "datac";
+defparam \enc01|bit2_or_3~1 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y4_N6
+maxii_lcell \enc01|bit2_or_3 (
+// Equation(s):
+// \enc01|bit2_or_3~combout  = (\enc01|bit2_or_3~2_combout ) # (((\enc01|bit2_or_3~1_combout ) # (!\enc01|bit1_or_3~4_combout )) # (!\IN_30~combout ))
+
+	.clk(gnd),
+	.dataa(\enc01|bit2_or_3~2_combout ),
+	.datab(\IN_30~combout ),
+	.datac(\enc01|bit2_or_3~1_combout ),
+	.datad(\enc01|bit1_or_3~4_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit2_or_3~combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit2_or_3 .lut_mask = "fbff";
+defparam \enc01|bit2_or_3 .operation_mode = "normal";
+defparam \enc01|bit2_or_3 .output_mode = "comb_only";
+defparam \enc01|bit2_or_3 .register_cascade_mode = "off";
+defparam \enc01|bit2_or_3 .sum_lutc_input = "datac";
+defparam \enc01|bit2_or_3 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X2_Y1_N5
+maxii_lcell \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2] (
+// Equation(s):
+// \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer [2] = (\enc01|bit3_or_3~5_combout ) # ((!\IN_36~combout ))
+// \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cout [2] = CARRY((\enc01|bit3_or_3~5_combout ) # ((!\IN_36~combout )))
+// \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cout[2]~COUT1_1  = CARRY((\enc01|bit3_or_3~5_combout ) # ((!\IN_36~combout )))
+
+	.clk(gnd),
+	.dataa(\enc01|bit3_or_3~5_combout ),
+	.datab(\IN_36~combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer [2]),
+	.regout(),
+	.cout(),
+	.cout0(\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cout [2]),
+	.cout1(\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cout[2]~COUT1_1 ));
+// synopsys translate_off
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2] .lut_mask = "bbbb";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2] .operation_mode = "arithmetic";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2] .output_mode = "comb_only";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2] .register_cascade_mode = "off";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2] .sum_lutc_input = "datac";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2] .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X2_Y1_N4
+maxii_lcell \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[2]~6 (
+// Equation(s):
+// \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[2]~6_combout  = (\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2_combout  & (((!\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer [2])))) # 
+// (!\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2_combout  & ((\enc01|bit3_or_3~5_combout ) # ((!\IN_36~combout ))))
+
+	.clk(gnd),
+	.dataa(\enc01|bit3_or_3~5_combout ),
+	.datab(\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2_combout ),
+	.datac(\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer [2]),
+	.datad(\IN_36~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[2]~6_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[2]~6 .lut_mask = "2e3f";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[2]~6 .operation_mode = "normal";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[2]~6 .output_mode = "comb_only";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[2]~6 .register_cascade_mode = "off";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[2]~6 .sum_lutc_input = "datac";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[2]~6 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X2_Y1_N6
+maxii_lcell \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~1 (
+// Equation(s):
+// \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~2  = (((\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cout [2])))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cout [2]),
+	.cin1(\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cout[2]~COUT1_1 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~2 ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~1 .cin0_used = "true";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~1 .cin1_used = "true";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~1 .lut_mask = "f0f0";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~1 .operation_mode = "normal";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~1 .output_mode = "comb_only";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~1 .register_cascade_mode = "off";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~1 .sum_lutc_input = "cin";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~1 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y3_N5
+maxii_lcell \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[3]~4 (
+// Equation(s):
+// \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[3]~4_combout  = \enc01|bit4_or_3~2_combout  $ (((\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~2 ) # 
+// ((!\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2_combout ))))
+
+	.clk(gnd),
+	.dataa(\enc01|bit4_or_3~2_combout ),
+	.datab(\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~2 ),
+	.datac(\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2_combout ),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[3]~4_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[3]~4 .lut_mask = "6565";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[3]~4 .operation_mode = "normal";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[3]~4 .output_mode = "comb_only";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[3]~4 .register_cascade_mode = "off";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[3]~4 .sum_lutc_input = "datac";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[3]~4 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y3_N9
+maxii_lcell \enc01|bit5_or_3~2 (
+// Equation(s):
+// \enc01|bit5_or_3~2_combout  = (((!\enc01|bit3_or_3~2_combout ) # (!\enc01|bit5_or_3~1_combout )) # (!\enc01|bit4_or_3~0_combout ))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\enc01|bit4_or_3~0_combout ),
+	.datac(\enc01|bit5_or_3~1_combout ),
+	.datad(\enc01|bit3_or_3~2_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|bit5_or_3~2_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|bit5_or_3~2 .lut_mask = "3fff";
+defparam \enc01|bit5_or_3~2 .operation_mode = "normal";
+defparam \enc01|bit5_or_3~2 .output_mode = "comb_only";
+defparam \enc01|bit5_or_3~2 .register_cascade_mode = "off";
+defparam \enc01|bit5_or_3~2 .sum_lutc_input = "datac";
+defparam \enc01|bit5_or_3~2 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y3_N8
+maxii_lcell \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[4]~7 (
+// Equation(s):
+// \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[4]~7_combout  = \enc01|bit5_or_3~2_combout  $ (((\enc01|bit4_or_3~2_combout  & (!\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~2  & 
+// \enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2_combout ))))
+
+	.clk(gnd),
+	.dataa(\enc01|bit4_or_3~2_combout ),
+	.datab(\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~2 ),
+	.datac(\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2_combout ),
+	.datad(\enc01|bit5_or_3~2_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[4]~7_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[4]~7 .lut_mask = "df20";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[4]~7 .operation_mode = "normal";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[4]~7 .output_mode = "comb_only";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[4]~7 .register_cascade_mode = "off";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[4]~7 .sum_lutc_input = "datac";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[4]~7 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y3_N7
+maxii_lcell \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[3]~0 (
+// Equation(s):
+// \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[3]~0_combout  = (((\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~2 ))) # (!\enc01|bit4_or_3~2_combout )
+
+	.clk(gnd),
+	.dataa(\enc01|bit4_or_3~2_combout ),
+	.datab(vcc),
+	.datac(\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[2]~2 ),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[3]~0_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[3]~0 .lut_mask = "f5f5";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[3]~0 .operation_mode = "normal";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[3]~0 .output_mode = "comb_only";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[3]~0 .register_cascade_mode = "off";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[3]~0 .sum_lutc_input = "datac";
+defparam \enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[3]~0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y3_N2
+maxii_lcell \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[5]~5 (
+// Equation(s):
+// \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[5]~5_combout  = \enc01|bit6_or_2~combout  $ (((\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2_combout  & ((\enc01|bit5_or_3~2_combout ) # 
+// (\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[3]~0_combout )))))
+
+	.clk(gnd),
+	.dataa(\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2_combout ),
+	.datab(\enc01|bit5_or_3~2_combout ),
+	.datac(\enc_limiter|instcond_addr_1|LPM_ADD_SUB_component|adder|result_node|cs_buffer[3]~0_combout ),
+	.datad(\enc01|bit6_or_2~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[5]~5_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[5]~5 .lut_mask = "57a8";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[5]~5 .operation_mode = "normal";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[5]~5 .output_mode = "comb_only";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[5]~5 .register_cascade_mode = "off";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[5]~5 .sum_lutc_input = "datac";
+defparam \enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[5]~5 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y2_N2
+maxii_lcell \~GND (
+// Equation(s):
+// \~GND~combout  = GND
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\~GND~combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \~GND .lut_mask = "0000";
+defparam \~GND .operation_mode = "normal";
+defparam \~GND .output_mode = "comb_only";
+defparam \~GND .register_cascade_mode = "off";
+defparam \~GND .sum_lutc_input = "datac";
+defparam \~GND .synch_mode = "off";
+// synopsys translate_on
+
+// Location: UFM_X0_Y1_N4
+maxii_ufm \inst4|auto_generated|maxii_ufm_block1 (
+	.drdin(gnd),
+	.drclk(gnd),
+	.drshft(vcc),
+	.ardin(gnd),
+	.arclk(gnd),
+	.arshft(gnd),
+	.program(gnd),
+	.erase(gnd),
+	.oscena(!\~GND~combout ),
+	.sbdin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.drdout(\inst4|auto_generated|maxii_ufm_block1~drdout ),
+	.busy(),
+	.osc(\inst4|auto_generated|osc ),
+	.sbdout(),
+	.bgpbusy());
+// synopsys translate_off
+defparam \inst4|auto_generated|maxii_ufm_block1 .address_width = 9;
+defparam \inst4|auto_generated|maxii_ufm_block1 .erase_time = 500000000;
+defparam \inst4|auto_generated|maxii_ufm_block1 .init_file = "none";
+defparam \inst4|auto_generated|maxii_ufm_block1 .osc_sim_setting = 136000;
+defparam \inst4|auto_generated|maxii_ufm_block1 .program_time = 100000;
+// synopsys translate_on
+
+// Location: LC_X7_Y3_N8
+maxii_lcell \enc01|mem_shift_or~0 (
+// Equation(s):
+// \enc01|mem_shift_or~0_combout  = (((!\IN_32~combout ) # (!\IN_36~combout )) # (!\IN_8~combout )) # (!\IN_4~combout )
+
+	.clk(gnd),
+	.dataa(\IN_4~combout ),
+	.datab(\IN_8~combout ),
+	.datac(\IN_36~combout ),
+	.datad(\IN_32~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|mem_shift_or~0_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|mem_shift_or~0 .lut_mask = "7fff";
+defparam \enc01|mem_shift_or~0 .operation_mode = "normal";
+defparam \enc01|mem_shift_or~0 .output_mode = "comb_only";
+defparam \enc01|mem_shift_or~0 .register_cascade_mode = "off";
+defparam \enc01|mem_shift_or~0 .sum_lutc_input = "datac";
+defparam \enc01|mem_shift_or~0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y2_N6
+maxii_lcell \enc01|mem_shift_or~1 (
+// Equation(s):
+// \enc01|mem_shift_or~1_combout  = (((!\IN_16~combout )) # (!\IN_12~combout ))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\IN_12~combout ),
+	.datac(\IN_16~combout ),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|mem_shift_or~1_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|mem_shift_or~1 .lut_mask = "3f3f";
+defparam \enc01|mem_shift_or~1 .operation_mode = "normal";
+defparam \enc01|mem_shift_or~1 .output_mode = "comb_only";
+defparam \enc01|mem_shift_or~1 .register_cascade_mode = "off";
+defparam \enc01|mem_shift_or~1 .sum_lutc_input = "datac";
+defparam \enc01|mem_shift_or~1 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y2_N2
+maxii_lcell \enc01|mem_shift_or~2 (
+// Equation(s):
+// \enc01|mem_shift_or~2_combout  = (((\enc01|mem_shift_or~1_combout ) # (!\IN_28~combout )) # (!\IN_20~combout )) # (!\IN_24~combout )
+
+	.clk(gnd),
+	.dataa(\IN_24~combout ),
+	.datab(\IN_20~combout ),
+	.datac(\enc01|mem_shift_or~1_combout ),
+	.datad(\IN_28~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\enc01|mem_shift_or~2_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \enc01|mem_shift_or~2 .lut_mask = "f7ff";
+defparam \enc01|mem_shift_or~2 .operation_mode = "normal";
+defparam \enc01|mem_shift_or~2 .output_mode = "comb_only";
+defparam \enc01|mem_shift_or~2 .register_cascade_mode = "off";
+defparam \enc01|mem_shift_or~2 .sum_lutc_input = "datac";
+defparam \enc01|mem_shift_or~2 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y4_N2
+maxii_lcell \key_debounce|debounce_dff_1 (
+// Equation(s):
+// \key_debounce|debounce_dff_1~regout  = DFFEAS((!\enc01|bit2_or_3~combout  & (!\enc01|mem_shift_or~0_combout  & (!\enc01|mem_shift_or~2_combout  & !\enc01|bit1_or_3~combout ))), GLOBAL(\inst4|auto_generated|osc ), VCC, , , , , , )
+
+	.clk(\inst4|auto_generated|osc ),
+	.dataa(\enc01|bit2_or_3~combout ),
+	.datab(\enc01|mem_shift_or~0_combout ),
+	.datac(\enc01|mem_shift_or~2_combout ),
+	.datad(\enc01|bit1_or_3~combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(),
+	.regout(\key_debounce|debounce_dff_1~regout ),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \key_debounce|debounce_dff_1 .lut_mask = "0001";
+defparam \key_debounce|debounce_dff_1 .operation_mode = "normal";
+defparam \key_debounce|debounce_dff_1 .output_mode = "reg_only";
+defparam \key_debounce|debounce_dff_1 .register_cascade_mode = "off";
+defparam \key_debounce|debounce_dff_1 .sum_lutc_input = "datac";
+defparam \key_debounce|debounce_dff_1 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y4_N8
+maxii_lcell \key_debounce|debounce_dff_2 (
+// Equation(s):
+// \key_debounce|debounce_dff_2~regout  = DFFEAS((((\key_debounce|debounce_dff_1~regout ))), GLOBAL(\inst4|auto_generated|osc ), VCC, , , , , , )
+
+	.clk(\inst4|auto_generated|osc ),
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(\key_debounce|debounce_dff_1~regout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(),
+	.regout(\key_debounce|debounce_dff_2~regout ),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \key_debounce|debounce_dff_2 .lut_mask = "ff00";
+defparam \key_debounce|debounce_dff_2 .operation_mode = "normal";
+defparam \key_debounce|debounce_dff_2 .output_mode = "reg_only";
+defparam \key_debounce|debounce_dff_2 .register_cascade_mode = "off";
+defparam \key_debounce|debounce_dff_2 .sum_lutc_input = "datac";
+defparam \key_debounce|debounce_dff_2 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y4_N1
+maxii_lcell \key_debounce|debounce_dff_3 (
+// Equation(s):
+// \key_debounce|debounce_and  = LCELL(((\key_debounce|debounce_dff_1~regout  & (F1_debounce_dff_3 & \key_debounce|debounce_dff_2~regout ))))
+
+	.clk(\inst4|auto_generated|osc ),
+	.dataa(vcc),
+	.datab(\key_debounce|debounce_dff_1~regout ),
+	.datac(\key_debounce|debounce_dff_2~regout ),
+	.datad(\key_debounce|debounce_dff_2~regout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(\key_debounce|debounce_and ),
+	.regout(\key_debounce|debounce_dff_3~regout ),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \key_debounce|debounce_dff_3 .lut_mask = "c000";
+defparam \key_debounce|debounce_dff_3 .operation_mode = "normal";
+defparam \key_debounce|debounce_dff_3 .output_mode = "comb_only";
+defparam \key_debounce|debounce_dff_3 .register_cascade_mode = "off";
+defparam \key_debounce|debounce_dff_3 .sum_lutc_input = "qfbk";
+defparam \key_debounce|debounce_dff_3 .synch_mode = "on";
+// synopsys translate_on
+
+// Location: LC_X7_Y4_N7
+maxii_lcell \key_counter|map_tff_1 (
+// Equation(s):
+// \key_counter|map_tff_1~regout  = DFFEAS((((!\key_counter|map_tff_1~regout ))), \key_debounce|debounce_and , VCC, , , , , , )
+
+	.clk(\key_debounce|debounce_and ),
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(\key_counter|map_tff_1~regout ),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(),
+	.regout(\key_counter|map_tff_1~regout ),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \key_counter|map_tff_1 .lut_mask = "0f0f";
+defparam \key_counter|map_tff_1 .operation_mode = "normal";
+defparam \key_counter|map_tff_1 .output_mode = "reg_only";
+defparam \key_counter|map_tff_1 .register_cascade_mode = "off";
+defparam \key_counter|map_tff_1 .sum_lutc_input = "datac";
+defparam \key_counter|map_tff_1 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X4_Y4_N2
+maxii_lcell \key_counter|map_tff_2 (
+// Equation(s):
+// \key_counter|map_tff_2~regout  = DFFEAS((((!\key_counter|map_tff_2~regout ))), !\key_counter|map_tff_1~regout , VCC, , , , , , )
+
+	.clk(!\key_counter|map_tff_1~regout ),
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(\key_counter|map_tff_2~regout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(),
+	.regout(\key_counter|map_tff_2~regout ),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \key_counter|map_tff_2 .lut_mask = "00ff";
+defparam \key_counter|map_tff_2 .operation_mode = "normal";
+defparam \key_counter|map_tff_2 .output_mode = "reg_only";
+defparam \key_counter|map_tff_2 .register_cascade_mode = "off";
+defparam \key_counter|map_tff_2 .sum_lutc_input = "datac";
+defparam \key_counter|map_tff_2 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X4_Y4_N4
+maxii_lcell \key_counter|map_tff_3 (
+// Equation(s):
+// \key_counter|map_tff_3~regout  = DFFEAS((((!\key_counter|map_tff_3~regout ))), !\key_counter|map_tff_2~regout , VCC, , , , , , )
+
+	.clk(!\key_counter|map_tff_2~regout ),
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(\key_counter|map_tff_3~regout ),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(),
+	.regout(\key_counter|map_tff_3~regout ),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \key_counter|map_tff_3 .lut_mask = "0f0f";
+defparam \key_counter|map_tff_3 .operation_mode = "normal";
+defparam \key_counter|map_tff_3 .output_mode = "reg_only";
+defparam \key_counter|map_tff_3 .register_cascade_mode = "off";
+defparam \key_counter|map_tff_3 .sum_lutc_input = "datac";
+defparam \key_counter|map_tff_3 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y4_N2
+maxii_lcell \key_counter|map_tff_4 (
+// Equation(s):
+// \key_counter|map_tff_4~regout  = DFFEAS((((!\key_counter|map_tff_4~regout ))), !\key_counter|map_tff_3~regout , VCC, , , , , , )
+
+	.clk(!\key_counter|map_tff_3~regout ),
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(\key_counter|map_tff_4~regout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(),
+	.regout(\key_counter|map_tff_4~regout ),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \key_counter|map_tff_4 .lut_mask = "00ff";
+defparam \key_counter|map_tff_4 .operation_mode = "normal";
+defparam \key_counter|map_tff_4 .output_mode = "reg_only";
+defparam \key_counter|map_tff_4 .register_cascade_mode = "off";
+defparam \key_counter|map_tff_4 .sum_lutc_input = "datac";
+defparam \key_counter|map_tff_4 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y4_N4
+maxii_lcell \key_counter|map_tff_5 (
+// Equation(s):
+// \key_counter|map_tff_5~regout  = DFFEAS((((!\key_counter|map_tff_5~regout ))), !\key_counter|map_tff_4~regout , VCC, , , , , , )
+
+	.clk(!\key_counter|map_tff_4~regout ),
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(\key_counter|map_tff_5~regout ),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(),
+	.regout(\key_counter|map_tff_5~regout ),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \key_counter|map_tff_5 .lut_mask = "0f0f";
+defparam \key_counter|map_tff_5 .operation_mode = "normal";
+defparam \key_counter|map_tff_5 .output_mode = "reg_only";
+defparam \key_counter|map_tff_5 .register_cascade_mode = "off";
+defparam \key_counter|map_tff_5 .sum_lutc_input = "datac";
+defparam \key_counter|map_tff_5 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X2_Y4_N6
+maxii_lcell \key_counter|map_tff_6 (
+// Equation(s):
+// \key_counter|map_tff_6~regout  = DFFEAS((((!\key_counter|map_tff_6~regout ))), !\key_counter|map_tff_5~regout , VCC, , , , , , )
+
+	.clk(!\key_counter|map_tff_5~regout ),
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(\key_counter|map_tff_6~regout ),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.combout(),
+	.regout(\key_counter|map_tff_6~regout ),
+	.cout(),
+	.cout0(),
+	.cout1());
+// synopsys translate_off
+defparam \key_counter|map_tff_6 .lut_mask = "0f0f";
+defparam \key_counter|map_tff_6 .operation_mode = "normal";
+defparam \key_counter|map_tff_6 .output_mode = "reg_only";
+defparam \key_counter|map_tff_6 .register_cascade_mode = "off";
+defparam \key_counter|map_tff_6 .sum_lutc_input = "datac";
+defparam \key_counter|map_tff_6 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_81,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+maxii_io \OUT_OVERFLOW_1~I (
+	.datain(\enc_limiter|comp_max_1|LPM_COMPARE_component|auto_generated|op_1~2_combout ),
+	.oe(vcc),
+	.combout(),
+	.padio(OUT_OVERFLOW_1));
+// synopsys translate_off
+defparam \OUT_OVERFLOW_1~I .operation_mode = "output";
+// synopsys translate_on
+
+// Location: PIN_99,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+maxii_io \OUT_1~I (
+	.datain(\enc01|bit1_or_3~combout ),
+	.oe(vcc),
+	.combout(),
+	.padio(OUT_1));
+// synopsys translate_off
+defparam \OUT_1~I .operation_mode = "output";
+// synopsys translate_on
+
+// Location: PIN_98,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+maxii_io \OUT_2~I (
+	.datain(\enc01|bit2_or_3~combout ),
+	.oe(vcc),
+	.combout(),
+	.padio(OUT_2));
+// synopsys translate_off
+defparam \OUT_2~I .operation_mode = "output";
+// synopsys translate_on
+
+// Location: PIN_97,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+maxii_io \OUT_3~I (
+	.datain(\enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[2]~6_combout ),
+	.oe(vcc),
+	.combout(),
+	.padio(OUT_3));
+// synopsys translate_off
+defparam \OUT_3~I .operation_mode = "output";
+// synopsys translate_on
+
+// Location: PIN_96,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+maxii_io \OUT_4~I (
+	.datain(\enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[3]~4_combout ),
+	.oe(vcc),
+	.combout(),
+	.padio(OUT_4));
+// synopsys translate_off
+defparam \OUT_4~I .operation_mode = "output";
+// synopsys translate_on
+
+// Location: PIN_95,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+maxii_io \OUT_5~I (
+	.datain(\enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[4]~7_combout ),
+	.oe(vcc),
+	.combout(),
+	.padio(OUT_5));
+// synopsys translate_off
+defparam \OUT_5~I .operation_mode = "output";
+// synopsys translate_on
+
+// Location: PIN_92,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+maxii_io \OUT_6~I (
+	.datain(\enc_limiter|bus_mux|LPM_MUX_component|auto_generated|result_node[5]~5_combout ),
+	.oe(vcc),
+	.combout(),
+	.padio(OUT_6));
+// synopsys translate_off
+defparam \OUT_6~I .operation_mode = "output";
+// synopsys translate_on
+
+// Location: PIN_91,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+maxii_io \OUT_7~I (
+	.datain(\key_counter|map_tff_1~regout ),
+	.oe(vcc),
+	.combout(),
+	.padio(OUT_7));
+// synopsys translate_off
+defparam \OUT_7~I .operation_mode = "output";
+// synopsys translate_on
+
+// Location: PIN_90,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+maxii_io \OUT_8~I (
+	.datain(\key_counter|map_tff_2~regout ),
+	.oe(vcc),
+	.combout(),
+	.padio(OUT_8));
+// synopsys translate_off
+defparam \OUT_8~I .operation_mode = "output";
+// synopsys translate_on
+
+// Location: PIN_89,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+maxii_io \OUT_9~I (
+	.datain(\key_counter|map_tff_3~regout ),
+	.oe(vcc),
+	.combout(),
+	.padio(OUT_9));
+// synopsys translate_off
+defparam \OUT_9~I .operation_mode = "output";
+// synopsys translate_on
+
+// Location: PIN_88,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+maxii_io \OUT_10~I (
+	.datain(\key_counter|map_tff_4~regout ),
+	.oe(vcc),
+	.combout(),
+	.padio(OUT_10));
+// synopsys translate_off
+defparam \OUT_10~I .operation_mode = "output";
+// synopsys translate_on
+
+// Location: PIN_87,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+maxii_io \OUT_11~I (
+	.datain(\key_counter|map_tff_5~regout ),
+	.oe(vcc),
+	.combout(),
+	.padio(OUT_11));
+// synopsys translate_off
+defparam \OUT_11~I .operation_mode = "output";
+// synopsys translate_on
+
+// Location: PIN_86,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+maxii_io \OUT_12~I (
+	.datain(\key_counter|map_tff_6~regout ),
+	.oe(vcc),
+	.combout(),
+	.padio(OUT_12));
+// synopsys translate_off
+defparam \OUT_12~I .operation_mode = "output";
+// synopsys translate_on
+
+endmodule

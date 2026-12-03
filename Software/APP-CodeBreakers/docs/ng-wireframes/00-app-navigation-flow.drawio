@@ -1,0 +1,82 @@
+<mxfile host="Electron" modified="2026-05-25T17:00:00.000Z" version="26.0.0">
+  <diagram name="Application Navigation Flow" id="app-navigation-flow">
+    <mxGraphModel dx="1920" dy="1080" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="nav-title" value="Enigma-NG — Application Navigation Flow" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;fontSize=18;fontStyle=1;align=center;" vertex="1" parent="1"><mxGeometry x="380" y="10" width="1160" height="28" as="geometry"/></mxCell>
+        <mxCell id="nav-start" value="App Launch" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="1"><mxGeometry x="870" y="50" width="180" height="50" as="geometry"/></mxCell>
+        <mxCell id="nav-splash" value="Splash / Init Screen" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1"><mxGeometry x="840" y="148" width="240" height="50" as="geometry"/></mxCell>
+        <mxCell id="nav-hw-detect" value="Hardware Detected?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1"><mxGeometry x="830" y="236" width="260" height="80" as="geometry"/></mxCell>
+        <mxCell id="nav-no-hw" value="No Hardware Mode
+(Educational Only)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#aaaaaa;fontColor=#555555;fontSize=12;" vertex="1" parent="1"><mxGeometry x="220" y="310" width="220" height="52" as="geometry"/></mxCell>
+        <mxCell id="nav-dashboard" value="Main Dashboard" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#004D40;strokeColor=#002D28;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="840" y="340" width="240" height="55" as="geometry"/></mxCell>
+        <mxCell id="nav-hw-bg" value="" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#80CBC4;opacity=50;" vertex="1" parent="1"><mxGeometry x="80" y="415" width="640" height="380" as="geometry"/></mxCell>
+        <mxCell id="nav-edu-bg" value="" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#80CBC4;opacity=50;" vertex="1" parent="1"><mxGeometry x="740" y="415" width="700" height="380" as="geometry"/></mxCell>
+        <mxCell id="nav-hw-lbl" value="⚙  HARDWARE" style="text;strokeColor=none;fillColor=none;html=1;fontSize=13;fontStyle=1;align=left;fontColor=#004D40;" vertex="1" parent="1"><mxGeometry x="96" y="422" width="200" height="22" as="geometry"/></mxCell>
+        <mxCell id="nav-edu-lbl" value="✱  EDUCATIONAL" style="text;strokeColor=none;fillColor=none;html=1;fontSize=13;fontStyle=1;align=left;fontColor=#004D40;" vertex="1" parent="1"><mxGeometry x="756" y="422" width="220" height="22" as="geometry"/></mxCell>
+        <mxCell id="nav-hw-hist" value="History" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1"><mxGeometry x="90" y="460" width="165" height="50" as="geometry"/></mxCell>
+        <mxCell id="nav-hw-cfg" value="Configuration" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1"><mxGeometry x="280" y="460" width="165" height="50" as="geometry"/></mxCell>
+        <mxCell id="nav-hw-lm" value="Live Model" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1"><mxGeometry x="480" y="460" width="165" height="50" as="geometry"/></mxCell>
+        <mxCell id="nav-hw-cfg-hist" value="Historical Mode
+(Read-Only)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1"><mxGeometry x="228" y="554" width="185" height="50" as="geometry"/></mxCell>
+        <mxCell id="nav-hw-cfg-custom" value="Custom Mode" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#FFB300;fontColor=#333333;fontSize=11;" vertex="1" parent="1"><mxGeometry x="438" y="554" width="168" height="50" as="geometry"/></mxCell>
+        <mxCell id="nav-hw-sub-note" value="Nav rail shows
+saved configs:
+Custom, Enigma I,
+M4, TypeX…" style="text;strokeColor=#CCCCCC;fillColor=#FAFAFA;html=1;fontSize=9;fontColor=#777777;align=center;whiteSpace=wrap;rounded=1;" vertex="1" parent="1"><mxGeometry x="88" y="554" width="132" height="55" as="geometry"/></mxCell>
+        <mxCell id="nav-hw-drawer" value="Saved Components
+Drawer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1"><mxGeometry x="420" y="644" width="186" height="50" as="geometry"/></mxCell>
+        <mxCell id="nav-edu-tl" value="Timeline" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1"><mxGeometry x="748" y="460" width="148" height="50" as="geometry"/></mxCell>
+        <mxCell id="nav-edu-map" value="Map" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1"><mxGeometry x="912" y="460" width="128" height="50" as="geometry"/></mxCell>
+        <mxCell id="nav-edu-prof" value="Profiles" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1"><mxGeometry x="1058" y="460" width="148" height="50" as="geometry"/></mxCell>
+        <mxCell id="nav-edu-cfgs" value="Configurations" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1"><mxGeometry x="1224" y="460" width="170" height="50" as="geometry"/></mxCell>
+        <mxCell id="nav-edu-tl-det" value="Event Detail Pane
+(resizable, right side)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1"><mxGeometry x="748" y="554" width="148" height="52" as="geometry"/></mxCell>
+        <mxCell id="nav-edu-map-loc" value="Location Detail Pane
+(resizable, right side)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1"><mxGeometry x="912" y="554" width="128" height="52" as="geometry"/></mxCell>
+        <mxCell id="nav-edu-prof-det" value="Profile Detail
+(inline, right panel)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1"><mxGeometry x="1058" y="554" width="148" height="52" as="geometry"/></mxCell>
+        <mxCell id="nav-edu-cfg-det" value="Config Detail
+(inline, right panel)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1"><mxGeometry x="1224" y="554" width="170" height="52" as="geometry"/></mxCell>
+        <mxCell id="nav-settings" value="Settings" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;" vertex="1" parent="1"><mxGeometry x="1462" y="460" width="155" height="50" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-bg" value="" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#CCCCCC;" vertex="1" parent="1"><mxGeometry x="1462" y="534" width="260" height="274" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-title" value="LEGEND" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1"><mxGeometry x="1562" y="544" width="60" height="22" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-b0" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="1480" y="574" width="26" height="18" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-t0" value="Screen / Tab" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;fontSize=11;align=left;" vertex="1" parent="1"><mxGeometry x="1514" y="574" width="190" height="18" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-b1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="1480" y="604" width="26" height="18" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-t1" value="Modal / Drawer / Pane" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;fontSize=11;align=left;" vertex="1" parent="1"><mxGeometry x="1514" y="604" width="190" height="18" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-b2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="1480" y="634" width="26" height="18" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-t2" value="Decision" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;fontSize=11;align=left;" vertex="1" parent="1"><mxGeometry x="1514" y="634" width="190" height="18" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-b3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#004D40;strokeColor=#002D28;" vertex="1" parent="1"><mxGeometry x="1480" y="664" width="26" height="18" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-t3" value="Hub / Home" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;fontSize=11;align=left;" vertex="1" parent="1"><mxGeometry x="1514" y="664" width="190" height="18" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-b4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#FFB300;" vertex="1" parent="1"><mxGeometry x="1480" y="694" width="26" height="18" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-t4" value="Sub-mode" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;fontSize=11;align=left;" vertex="1" parent="1"><mxGeometry x="1514" y="694" width="190" height="18" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-b5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#aaaaaa;" vertex="1" parent="1"><mxGeometry x="1480" y="724" width="26" height="18" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-t5" value="Disabled (No-HW)" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;fontSize=11;align=left;" vertex="1" parent="1"><mxGeometry x="1514" y="724" width="190" height="18" as="geometry"/></mxCell>
+        <mxCell id="nav-leg-note" value="Dashed blue = Nav Rail&lt;br&gt;Solid grey = sub-navigation&lt;br&gt;Dashed grey = close / back" style="text;strokeColor=none;fillColor=none;html=1;fontSize=9;fontColor=#777777;align=left;" vertex="1" parent="1"><mxGeometry x="1480" y="760" width="242" height="46" as="geometry"/></mxCell>
+        <mxCell id="e-start-splash" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;" edge="1" source="nav-start" target="nav-splash" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-splash-detect" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;" edge="1" source="nav-splash" target="nav-hw-detect" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-detect-yes" value="YES" style="edgeStyle=orthogonalEdgeStyle;html=1;" edge="1" source="nav-hw-detect" target="nav-dashboard" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-detect-no" value="NO" style="edgeStyle=orthogonalEdgeStyle;html=1;" edge="1" source="nav-hw-detect" target="nav-no-hw" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-no-hw-dash" value="Educational-only mode" style="edgeStyle=orthogonalEdgeStyle;html=1;" edge="1" source="nav-no-hw" target="nav-dashboard" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-dash-hist" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#6c8ebf;" edge="1" source="nav-dashboard" target="nav-hw-hist" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-dash-cfg" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#6c8ebf;" edge="1" source="nav-dashboard" target="nav-hw-cfg" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-dash-lm" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#6c8ebf;" edge="1" source="nav-dashboard" target="nav-hw-lm" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-dash-tl" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#6c8ebf;" edge="1" source="nav-dashboard" target="nav-edu-tl" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-dash-map" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#6c8ebf;" edge="1" source="nav-dashboard" target="nav-edu-map" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-dash-prof" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#6c8ebf;" edge="1" source="nav-dashboard" target="nav-edu-prof" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-dash-cfgs" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#6c8ebf;" edge="1" source="nav-dashboard" target="nav-edu-cfgs" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-dash-set" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#6c8ebf;" edge="1" source="nav-dashboard" target="nav-settings" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-cfg-hist" value="select Historical" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#aaaaaa;fontSize=10;" edge="1" source="nav-hw-cfg" target="nav-hw-cfg-hist" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-cfg-custom" value="select Custom" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#aaaaaa;fontSize=10;" edge="1" source="nav-hw-cfg" target="nav-hw-cfg-custom" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-custom-open" value="open" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#aaaaaa;fontSize=10;" edge="1" source="nav-hw-cfg-custom" target="nav-hw-drawer" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-drawer-close" value="close / apply" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#9673a6;endArrow=open;endFill=0;fontSize=10;" edge="1" source="nav-hw-drawer" target="nav-hw-cfg-custom" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-tl-det" value="select / deselect" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#aaaaaa;fontSize=10;startArrow=open;startFill=0;endArrow=open;endFill=0;" edge="1" source="nav-edu-tl" target="nav-edu-tl-det" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-map-loc" value="select / deselect" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#aaaaaa;fontSize=10;startArrow=open;startFill=0;endArrow=open;endFill=0;" edge="1" source="nav-edu-map" target="nav-edu-map-loc" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-prof-det" value="select / deselect" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#aaaaaa;fontSize=10;startArrow=open;startFill=0;endArrow=open;endFill=0;" edge="1" source="nav-edu-prof" target="nav-edu-prof-det" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e-cfgs-det" value="select / deselect" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#aaaaaa;fontSize=10;startArrow=open;startFill=0;endArrow=open;endFill=0;" edge="1" source="nav-edu-cfgs" target="nav-edu-cfg-det" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
